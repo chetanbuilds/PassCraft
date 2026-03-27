@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>PassCraft | Secure Random and Memorable Password Generator</title>
+  <meta
+    name="description"
+    content="Generate secure random passwords and memorable passphrases instantly with PassCraft. Fast, simple, and browser-based."
+  />
+  <meta
+    name="keywords"
+    content="password generator, memorable password, secure password, passphrase generator, random password"
+  />
+  <meta name="author" content="PassCraft" />
+
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+        <div class="logo-container">
+        <img src="favicon.png" alt="PassCraft Logo" class="logo" />
+        <p class="brand">PassCraft</p>
+        </div>
+      <h1>Create strong and memorable passwords in seconds</h1>
+      <p class="subtitle">
+        Generate secure passwords and easy-to-remember passphrases right in your browser.
+      </p>
+      <p class="trust-note">
+        Passwords are generated locally in your browser. We do not store your data.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Random Password Generator</h2>
+      <p class="section-text">
+        Build a stronger password with the options below.
+      </p>
+
+      <div class="options-grid">
+        <label class="option-item">
+          <input type="checkbox" id="uppercase" checked />
+          Uppercase letters
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="lowercase" checked />
+          Lowercase letters
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="number" checked />
+          Numbers
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="symbol" />
+          Symbols
+        </label>
+      </div>
+
+      <div class="length-row">
+        <label for="length">Password length</label>
+        <input type="number" id="length" min="1" max="30" value="12" />
+      </div>
+
+      <div class="button-row">
+        <button onclick="generateRandomPassword()">Generate Password</button>
+        <button class="secondary-btn" onclick="copyPassword()">Copy Password</button>
+      </div>
+
+      <p id="psw" class="output-box"></p>
+
+      <div class="strength-wrapper">
+        <p class="strength-label">
+          Strength: <span id="strength-text">Not generated yet</span>
+        </p>
+        <div class="strength-bar">
+          <div id="strength-fill"></div>
+        </div>
+      </div>
+
+      <p id="random-status" class="status-text"></p>
+    </section>
+
+    <section class="card">
+      <h2>Memorable Password Generator</h2>
+      <p class="section-text">
+        Create a passphrase using themed words that are easier to remember.
+      </p>
+
+      <h3>Choose at least two word categories</h3>
+      <div class="options-grid">
+        <label class="option-item">
+          <input type="checkbox" id="animals" checked />
+          Animals
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="foods" checked />
+          Foods
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="nature" />
+          Nature
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="space" />
+          Space
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="weather" />
+          Weather
+        </label>
+      </div>
+
+      <h3>Optional strength boosters</h3>
+      <div class="options-grid">
+        <label class="option-item">
+          <input type="checkbox" id="mem-uppercase" checked />
+          Capitalize each word
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="mem-number" />
+          Add numbers
+        </label>
+
+        <label class="option-item">
+          <input type="checkbox" id="mem-symbol" />
+          Add a symbol
+        </label>
+      </div>
+
+      <div class="button-row">
+        <button onclick="generateMemorablePassword()">Generate Password</button>
+        <button class="secondary-btn" onclick="memcopyPassword()">Copy Password</button>
+      </div>
+
+      <p id="mempsw" class="output-box"></p>
+      <p id="mem-status" class="status-text"></p>
+    </section>
+
+    <section class="card">
+      <h2>Why use PassCraft?</h2>
+      <p class="section-text">
+        PassCraft helps you create strong random passwords and memorable passphrases in seconds.
+        Everything is generated in your browser, so your passwords are not stored on our servers.
+      </p>
+
+      <h3>Tips for better password security</h3>
+      <ul class="tips-list">
+        <li>Use a different password for every account.</li>
+        <li>Choose longer passwords whenever possible.</li>
+        <li>Enable two-factor authentication for important accounts.</li>
+        <li>Store passwords safely in a password manager.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 PassCraft</p>
+      <p class="footer-note">
+        <a href="privacy.html">Privacy Policy</a> •
+        <a href="terms.html">Terms</a> •
+        <a href="contact.html">Contact</a> •
+        <a href="about.html">About</a>
+      </p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
