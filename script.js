@@ -16,32 +16,69 @@ const strengthFillEl = document.getElementById("strength-fill");
 const animalsWords = [
   "tiger", "panda", "otter", "falcon", "rabbit",
   "leopard", "koala", "dolphin", "wolf", "eagle",
-  "zebra", "fox", "lion", "monkey", "whale"
+  "zebra", "fox", "lion", "monkey", "whale",
+  "bear", "kangaroo", "giraffe", "elephant", "cheetah",
+  "hyena", "buffalo", "antelope", "raccoon", "squirrel",
+  "deer", "horse", "donkey", "camel", "llama",
+  "alpaca", "goat", "sheep", "pig", "cow",
+  "chicken", "duck", "goose", "turkey", "peacock",
+  "owl", "hawk", "parrot", "sparrow", "flamingo",
+  "penguin", "seal", "shark", "octopus", "crab"
 ];
 
 const foodsWords = [
   "pizza", "burger", "taco", "pasta", "mango",
   "apple", "cookie", "noodle", "carrot", "banana",
-  "cheese", "pepper", "donut", "salad", "grapes"
+  "cheese", "pepper", "donut", "salad", "grapes",
+  "sandwich", "fries", "steak", "chicken", "rice",
+  "bread", "butter", "yogurt", "cereal", "pancake",
+  "waffle", "soup", "sushi", "ramen", "dumpling",
+  "meatball", "sausage", "bacon", "egg", "omelette",
+  "cupcake", "brownie", "chocolate", "icecream", "milkshake",
+  "smoothie", "juice", "coffee", "tea", "honey",
+  "jam", "pickle", "ketchup", "mustard", "mayonnaise"
 ];
+
 
 const natureWords = [
   "river", "forest", "sunset", "ocean", "mountain",
   "flower", "thunder", "breeze", "meadow", "desert",
-  "valley", "rain", "waterfall", "island", "stone"
+  "valley", "rain", "waterfall", "island", "stone",
+  "lake", "hill", "cliff", "canyon", "field",
+  "jungle", "stream", "pond", "glacier", "reef",
+  "beach", "shore", "tree", "branch", "leaf",
+  "grass", "soil", "sand", "rock", "cave",
+  "volcano", "geyser", "sky", "sun", "moon",
+  "star", "rainbow", "horizon", "earth", "nature",
+  "wild", "grove", "path", "trail", "wood"
 ];
 
 const spaceWords = [
   "planet", "galaxy", "comet", "meteor", "orbit",
   "rocket", "cosmos", "nebula", "saturn", "venus",
-  "eclipse", "star", "moon", "asteroid", "solar"
+  "eclipse", "star", "moon", "asteroid", "solar",
+  "mars", "jupiter", "mercury", "uranus", "neptune",
+  "pluto", "quasar", "pulsar", "cluster", "gravity",
+  "telescope", "astronaut", "spaceship", "launch", "mission",
+  "capsule", "station", "satellite", "universe", "vacuum",
+  "radiation", "lightyear", "blackhole", "supernova", "constellation",
+  "milkyway", "exoplanet", "orbiting", "dwarf", "asterism",
+  "cosmic", "lunar", "stellar", "interstellar", "galactic"
 ];
 
 const weatherWords = [
   "storm", "cloud", "sunny", "rainy", "windy",
   "snow", "frost", "lightning", "mist", "hail",
-  "drizzle", "thunder", "breeze", "fog", "blizzard"
+  "drizzle", "thunder", "breeze", "fog", "blizzard",
+  "humidity", "temperature", "forecast", "climate", "season",
+  "spring", "summer", "autumn", "winter", "heat",
+  "cold", "freeze", "ice", "stormy", "overcast",
+  "clear", "sunshine", "rainfall", "downpour", "gust",
+  "tornado", "hurricane", "cyclone", "typhoon", "monsoon",
+  "dew", "chill", "warm", "cool", "pressure",
+  "barometer", "visibility", "cloudy", "partly", "severe"
 ];
+
 
 const animalsEl = document.getElementById("animals");
 const foodsEl = document.getElementById("foods");
