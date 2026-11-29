@@ -4,7 +4,7 @@ A free web app that creates passwords in two ways: random passwords that are har
 
 **Live site:** [passcraft.space](https://passcraft.space)
 
-![PassCraft home page](images/hero.png)
+![PassCraft home page](hero.png)
 *The PassCraft home page. The green note under the title tells users their passwords never leave the browser.*
 
 ## Table of Contents
@@ -77,10 +77,10 @@ flowchart LR
 
 | Memorable passwords | Random passwords |
 |:---:|:---:|
-| <img src="images/memorable.png" width="420" alt="Memorable password generator"> | <img src="images/random.png" width="420" alt="Random password generator"> |
+| <img src="memorable.png" width="420" alt="Memorable password generator"> | <img src="random.png" width="420" alt="Random password generator"> |
 | Two themes picked (Animals and Foods), with each word capitalized | Upper, lower and numbers at length 12, rated Strong |
 
-<p align="center"><img src="images/mobile.png" width="260" alt="PassCraft on a phone"></p>
+<p align="center"><img src="mobile.png" width="260" alt="PassCraft on a phone"></p>
 <p align="center"><em>The same page on a phone screen.</em></p>
 
 ## How to Use and Run It
@@ -107,6 +107,7 @@ flowchart LR
 | `style.css` | Layout, colors and mobile styles |
 | `about.html`, `privacy.html`, `terms.html`, `contact.html` | Supporting pages |
 | `sitemap.xml`, `robots.txt` | Help search engines find the site |
+| `hero.png`, `memorable.png`, `random.png`, `mobile.png` | Screenshots used in this README |
 
 ## Outcome
 
