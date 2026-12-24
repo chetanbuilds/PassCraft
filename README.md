@@ -1,6 +1,6 @@
 # PassCraft: Strong and Memorable Password Generator
 
-A free web app that creates passwords in two ways: random passwords that are hard to guess, and word-based passphrases that are easy to remember. Everything runs in your browser, so no password is ever sent anywhere.
+A free website that creates passwords in two ways: random passwords that are hard to guess, and word-based passphrases that are easy to remember. Everything runs in your browser, so no password is ever sent anywhere.
 
 **Live site:** [passcraft.space](https://passcraft.space)
 
